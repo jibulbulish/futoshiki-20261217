@@ -7,6 +7,8 @@ search picks the empty cell with fewest legal values, checking row,
 column and direct inequality neighbours. Puzzles are unique, so the
 first complete grid is the answer. Input/output follow the batch
 contract: /input/<id>.in to /output/<id>.out, stdin/stdout fallback.
+Bounds from inequality chains prune most of the grid before search,
+so even 8x8 puzzles with sparse givens solve in milliseconds.
 """
 import os
 import sys
